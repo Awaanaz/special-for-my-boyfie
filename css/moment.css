@@ -1,0 +1,316 @@
+
+/* Mengatur seluruh elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tampilan halaman */
+body {
+    font-family: monospace;
+    min-height: 100vh;
+}
+
+/* Background */
+.moment-container {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 25px;
+    color: white;
+}
+
+/* Header */
+.moment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.moment-header p {
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+/* Tombol Home */
+.btn-home {
+    text-decoration: none;
+    background: rgba(23, 37, 84, 0.7);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 4px 4px 0 #000000;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-home:hover {
+    background: rgba(53, 86, 194, 0.7);
+    transform: translateY(-3px);
+}
+
+/* Bagian buku */
+.book-section {
+    text-align: center;
+    padding-top: 30px;
+}
+
+/* Judul */
+.book-section h1 {
+    font-size: 32px;
+    text-shadow: 3px 3px #172554;
+}
+
+.subtitle {
+    margin-top: 12px;
+    margin-bottom: 35px;
+    font-size: 14px;
+}
+
+/* Area perspektif */
+.book-scene {
+    display: flex;
+    justify-content: center;
+    perspective: 1800px;
+}
+
+/* Buku utama */
+.book {
+    position: relative;
+    width: 760px;
+    height: 430px;
+
+    display: flex;
+
+    background: #172554;
+    border: 7px solid #172554;
+
+    box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Halaman buku */
+.page {
+    position: relative;
+
+    width: 50%;
+    height: 100%;
+
+    background: #EFF6FF;
+    overflow: hidden;
+
+    padding: 0;
+}
+
+/* Halaman kiri dan kanan */
+.left-page {
+    border-right: 1px solid #93C5FD;
+}
+
+.right-page {
+    border-left: 1px solid #93C5FD;
+}
+
+/* Isi halaman */
+.page-content {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Foto memenuhi halaman */
+.page-content img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border: none;
+    box-shadow: none;
+}
+
+/* Halaman animasi */
+.flip-page {
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    width: 50%;
+    height: 100%;
+
+    transform-style: preserve-3d;
+    transform-origin: left center;
+
+    z-index: 5;
+    display: none;
+}
+
+/* Bagian depan dan belakang kertas */
+.flip-front,
+.flip-back {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    background: #EFF6FF;
+    color: #172554;
+
+    padding: 0;
+    overflow: hidden;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+/* Sisi belakang kertas */
+.flip-back {
+    transform: rotateY(180deg);
+}
+
+/* Foto pada halaman animasi */
+.flip-front img,
+.flip-back img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border: none;
+    box-shadow: none;
+}
+
+/* Animasi halaman berikutnya */
+.flip-page.flip-next {
+    transform-origin: left center;
+    animation: flipNext 0.9s ease-in-out forwards;
+}
+
+/* Animasi halaman sebelumnya */
+.flip-page.flip-prev {
+    left: 0;
+    transform-origin: right center;
+    animation: flipPrev 0.9s ease-in-out forwards;
+}
+
+@keyframes flipNext {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(-180deg);
+    }
+}
+
+@keyframes flipPrev {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(180deg);
+    }
+}
+
+/* Navigasi */
+.book-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Tombol navigasi */
+.book-navigation button {
+    text-decoration: none;
+    background: rgba(23, 37, 84, 0.7);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 4px 4px 0 #000000;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+/* Tombol nonaktif */
+.book-navigation button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Tombol Polaroid */
+.btn-polaroid {
+    display: none;
+
+    width: fit-content;
+    margin: 25px auto 0;
+
+    padding: 13px 20px;
+
+    background: #60A5FA;
+    color: #172554;
+
+    border: 3px solid white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 12px;
+}
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+
+    .moment-container {
+        padding: 15px;
+    }
+
+    .moment-header p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .book-section h1 {
+        font-size: 24px;
+    }
+
+    .book {
+        width: 100%;
+        max-width: 500px;
+        height: 350px;
+    }
+
+    .book-navigation {
+        gap: 12px;
+    }
+
+    .book-navigation button {
+        padding: 10px;
+        font-size: 11px;
+    }
+}

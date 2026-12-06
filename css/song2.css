@@ -1,0 +1,299 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN */
+.song2-container {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HEADER */
+.song2-header {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 20;
+}
+
+.btn-song2 {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(23, 37, 84, 0.7);
+    color: white;
+    border: 3px solid white;
+    box-shadow: 4px 4px 0 black;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.song2-content {
+    width: 90%;
+    max-width: 1050px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8%;
+}
+
+/* =========================
+   WINDOW
+========================= */
+
+.window-area {
+    width: 27%;
+    max-width: 250px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.window-frame {
+    width: 100%;
+    aspect-ratio: 0.88 / 1;
+    background: #2b3f54;
+    padding: 12px;
+}
+
+/* WINDOW GRID */
+.window-grid {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 8px;
+}
+
+.window-photo {
+    border: 2px solid #1a2430;
+    background:
+        radial-gradient(ellipse at 35% 25%, white 0 12%, transparent 13%),
+        radial-gradient(ellipse at 65% 30%, white 0 15%, transparent 16%),
+        linear-gradient(
+            to bottom,
+            #BDE8FF 0%,
+            #E5F7FF 65%,
+            #B4D86A 66%,
+            #8DAE22 100%
+        );
+}
+
+.window-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* GHOST */
+.window-ghost {
+    position: absolute;
+    width: 13%;
+    top: 4%;
+    left: 4%;
+    z-index: 4;
+}
+
+/* MUSHROOM */
+.window-mushroom {
+    position: absolute;
+    width: 25%;
+    bottom: -2%;
+    right: -5%;
+    z-index: 4;
+}
+
+/* VINYL */
+.vinyl2-button {
+    position: absolute;
+    width: 50%;
+    aspect-ratio: 1 / 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.vinyl2-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.vinyl2-button.playing img {
+    animation: spin2 3s linear infinite;
+}
+
+@keyframes spin2 {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================
+   GREEN NOTE
+========================= */
+
+.note-area {
+    width: 100%;
+    max-width: 600px;
+    flex-shrink: 0;
+}
+
+.note-image {
+    display: block;
+    width: 130%;
+    height: auto;
+    object-fit: contain;
+    transform: translate(-80px, -15px);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .song2-content {
+        width: 94%;
+        gap: 5%;
+    }
+
+    .window-area {
+        width: 28%;
+    }
+
+    .note-area {
+        width: 64%;
+    }
+
+    .window-frame {
+        padding: 8px;
+    }
+
+    .window-grid {
+        gap: 5px;
+    }
+
+}
+
+
+/* =========================
+   HP
+========================= */
+
+@media (max-width: 600px) {
+
+    .song2-container {
+        min-height: 100svh;
+        padding: 65px 5px 20px;
+    }
+
+    .song2-header {
+        top: 12px;
+        left: 12px;
+    }
+
+    .btn-song2 {
+        padding: 7px 12px;
+        font-size: 11px;
+        border-width: 2px;
+    }
+
+    .song2-content {
+        width: 96%;
+        gap: 4%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .window-area {
+        width: 30%;
+        flex-shrink: 0;
+    }
+
+    .window-frame {
+        padding: 5px;
+    }
+
+    .window-grid {
+        gap: 3px;
+    }
+
+    .note-area {
+        width: 60%;
+        flex-shrink: 0;
+    }
+
+    .window-ghost {
+        width: 15%;
+    }
+
+    .window-mushroom {
+        width: 28%;
+    }
+
+    .vinyl2-button {
+        width: 55%;
+    }
+
+}
+
+
+/* =========================
+   HP KECIL
+========================= */
+
+@media (max-width: 360px) {
+
+    .song2-content {
+        width: 97%;
+        gap: 3%;
+    }
+
+    .window-area {
+        width: 30%;
+    }
+
+    .note-area {
+        width: 67%;
+    }
+
+    .window-frame {
+        padding: 4px;
+    }
+
+    .window-grid {
+        gap: 2px;
+    }
+
+}

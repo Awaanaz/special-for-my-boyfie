@@ -1,0 +1,431 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: monospace;
+}
+
+/* MAIN */
+
+.song3-container {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HEADER */
+
+.song3-header {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 20;
+}
+
+.btn-song3 {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(23, 37, 84, 0.7);
+    color: white;
+    border: 3px solid white;
+    box-shadow: 4px 4px 0 black;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* CONTENT */
+
+.song3-content {
+    width: 90%;
+    max-width: 1050px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+}
+
+/* LETTER */
+
+.letter3-area {
+    width: 50%;
+    max-width: 420px;
+    min-width: 0;
+    flex: 0 1 420px;
+    position: relative;
+}
+
+.letter3-image {
+    display: block;
+    width: 155%;
+    max-width: 620px;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    transform: translate(-55px, -2px);
+}
+
+.song3-character {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    top: 3%;
+    right: 2%;
+    z-index: 3;
+    object-fit: contain;
+}
+
+.letter3-content {
+    width: 100%;
+    height: 100%;
+}
+
+/* VINYL */
+
+.vinyl3-button {
+    position: absolute;
+    width: 35%;
+    aspect-ratio: 1 / 1;
+    left: -20%;
+    bottom: -13%;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.vinyl3-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.vinyl3-button.playing img {
+    animation: spin3 3s linear infinite;
+}
+
+@keyframes spin3 {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* GALLERY */
+
+.gallery3-area {
+    width: 52%;
+    max-width: 490px;
+    position: relative;
+    padding-bottom: 55px;
+    transform: translateY(130px);
+}
+
+.gallery3-photos {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* PHOTO FRAME */
+
+.gallery3-frame {
+    width: 100%;
+    aspect-ratio: 0.85 / 1;
+    background: #092f55;
+    padding: 7px;
+    border: 1px solid #132439;
+    box-shadow: 3px 4px 0 rgba(15, 23, 42, 0.3);
+    overflow: hidden;
+}
+
+.gallery3-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* POTIONS */
+
+.potion3-decor {
+    position: absolute;
+    width: 100%;
+    height: 150px;
+    bottom: 55px;
+    left: 0;
+    z-index: 3;
+}
+
+.potion3-decor img {
+    position: absolute;
+    width: 9%;
+    max-height: 65px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Atur posisi setiap potion */
+.potion3-decor img:nth-child(1) {
+    left: -2%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(2) {
+    left: 4%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(3) {
+    left: 29%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(4) {
+    left: 35%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(5) {
+    left: 58%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(6) {
+    left: 64%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(7) {
+    left: 69%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(8) {
+    left: 87%;
+    bottom: -4px;
+}
+
+.potion3-decor img:nth-child(9) {
+    left: 92%;
+    bottom: -5px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .song3-content {
+        width: 94%;
+        gap: 4%;
+    }
+
+    .letter3-area {
+        width: 42%;
+    }
+
+    .letter3-image {
+        width: 145%;
+        max-width: 500px;
+    }
+
+    .song3-character {
+        width: 25%;
+    }
+
+    .gallery3-area {
+        width: 54%;
+        transform: translateY(100px);
+    }
+
+    .gallery3-frame {
+        padding: 5px;
+    }
+
+    .potion3-decor {
+        height: 130px;
+        bottom: 55px;
+    }
+
+    .potion3-decor img {
+        width: 10%;
+        max-height: 55px;
+    }
+
+}
+
+
+/* =========================
+   HP
+========================= */
+
+@media (max-width: 600px) {
+
+    .song3-container {
+        padding: 75px 10px 40px;
+    }
+
+    .song3-header {
+        top: 12px;
+        left: 12px;
+    }
+
+    .btn-song3 {
+        padding: 7px 12px;
+        font-size: 11px;
+        border-width: 2px;
+    }
+
+    .song3-content {
+        width: 96%;
+        flex-direction: column;
+        align-items: center;
+        gap: 55px;
+    }
+
+    /* LETTER */
+
+    .letter3-area {
+        width: 75%;
+        max-width: 300px;
+        flex: none;
+    }
+
+    .letter3-image {
+        width: 120%;
+        max-width: 350px;
+        max-height: 350px;
+        transform: translate(-15px, 5px);
+    }
+
+    .song3-character {
+        width: 25%;
+        top: 3%;
+        right: 2%;
+    }
+
+    /* VINYL */
+
+    .vinyl3-button {
+        width: 38%;
+        left: -5%;
+        bottom: -15%;
+        transform: none;
+    }
+
+    /* GALLERY */
+
+    .gallery3-area {
+        width: 90%;
+        max-width: 420px;
+        transform: none;
+        padding-bottom: 55px;
+    }
+
+    .gallery3-photos {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0;
+    }
+
+    .gallery3-frame {
+        padding: 4px;
+    }
+
+    /* POTIONS */
+
+    .potion3-decor {
+        height: 110px;
+        bottom: 55px;
+    }
+
+    .potion3-decor img {
+        width: 10%;
+        max-height: 45px;
+    }
+
+}
+
+
+/* =========================
+   HP KECIL
+========================= */
+
+@media (max-width: 360px) {
+
+    .song3-container {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .song3-content {
+        width: 98%;
+        gap: 45px;
+    }
+
+    /* LETTER */
+
+    .letter3-area {
+        width: 78%;
+        max-width: 260px;
+    }
+
+    .letter3-image {
+        width: 120%;
+        max-width: 310px;
+        max-height: 300px;
+        transform: translate(-12px, 5px);
+    }
+
+    /* VINYL */
+
+    .vinyl3-button {
+        width: 38%;
+        left: -5%;
+        bottom: -15%;
+    }
+
+    /* GALLERY */
+
+    .gallery3-area {
+        width: 96%;
+        padding-bottom: 45px;
+    }
+
+    .gallery3-frame {
+        padding: 3px;
+    }
+
+    /* POTIONS */
+
+    .potion3-decor {
+        height: 95px;
+        bottom: 45px;
+    }
+
+    .potion3-decor img {
+        width: 10%;
+        max-height: 38px;
+    }
+
+}

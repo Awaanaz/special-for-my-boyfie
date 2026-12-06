@@ -1,0 +1,175 @@
+/* Mengatur seluruh elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tampilan halaman */
+body {
+    font-family: monospace;
+    min-height: 100vh;
+}
+
+/* Background loading */
+.loading-container {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dekorasi bintang */
+.stars span {
+    position: absolute;
+    color: white;
+    font-size: 25px;
+
+    animation: twinkle 1.5s infinite alternate;
+}
+
+.stars span:nth-child(1) {
+    top: 15%;
+    left: 15%;
+}
+
+.stars span:nth-child(2) {
+    top: 25%;
+    right: 20%;
+}
+
+.stars span:nth-child(3) {
+    bottom: 20%;
+    left: 25%;
+}
+
+.stars span:nth-child(4) {
+    bottom: 30%;
+    right: 15%;
+}
+
+.stars span:nth-child(5) {
+    top: 60%;
+    left: 10%;
+}
+
+.stars span:nth-child(6) {
+    top: 10%;
+    right: 40%;
+}
+
+/* Animasi bintang */
+@keyframes twinkle {
+    from {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+/* Konten utama */
+.loading-content {
+    width: 90%;
+    max-width: 550px;
+
+    text-align: center;
+    color: white;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* Tulisan kecil */
+.small-title {
+    font-size: 16px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+/* Judul utama */
+.loading-content h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    letter-spacing: 5px;
+
+    text-shadow: 4px 4px 0 #172554;
+
+    margin-bottom: 50px;
+}
+
+/* Tulisan loading */
+.loading-text {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* Background loading bar */
+.loading-bar {
+    width: 100%;
+    height: 25px;
+
+    background: #172554;
+    border: 4px solid white;
+
+    padding: 3px;
+}
+
+/* Isi loading bar */
+.loading-progress {
+    width: 0%;
+    height: 100%;
+
+    background: #60A5FA;
+
+    transition: width 0.1s linear;
+}
+
+/* Persentase loading */
+.loading-percent {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* Tulisan bawah */
+.bottom-text {
+    position: absolute;
+    bottom: 30px;
+
+    color: white;
+    font-size: 13px;
+
+    text-shadow: 2px 2px #172554;
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+
+    .loading-content h1 {
+        font-size: 32px;
+    }
+
+    .small-title {
+        font-size: 12px;
+    }
+
+    .loading-text {
+        font-size: 11px;
+    }
+
+    .loading-bar {
+        height: 22px;
+    }
+}

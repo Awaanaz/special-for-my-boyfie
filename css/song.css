@@ -1,0 +1,136 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTAINER */
+.song-container {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 25px 40px;
+}
+
+/* HEADER */
+.song-header {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 20;
+}
+
+
+/* HOME BUTTON */
+.btn-home {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(23, 37, 84, 0.7);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 4px 4px 0 #000000;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+/* HOME HOVER */
+.btn-home:hover {
+    background: rgba(53, 86, 194, 0.7);
+    transform: translateY(-3px);
+}
+
+/* CONTENT */
+.song-content {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* TITLE */
+.song-content h1 {
+    color: #ffffff;
+    font-size: 38px;
+    text-shadow: 3px 3px 0 #000000;
+}
+
+.song-subtitle {
+    color: #ffffff;
+    margin-top: 12px;
+    text-shadow: 2px 2px 0 #000000;
+}
+
+/* SONG LIST */
+.song-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* SONG CARD */
+.song-card {
+    display: block;
+    width: 220px;
+    height: 220px;
+    transition: 0.2s ease;
+}
+
+.song-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* CARD HOVER */
+.song-card:hover {
+    transform: translateY(-8px) scale(1.04);
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+
+    .song-container {
+        padding: 18px;
+    }
+
+    .song-content h1 {
+        font-size: 27px;
+    }
+
+    .song-list {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .song-card {
+        width: 140px;
+        height: 140px;
+    }
+
+    .btn-home {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+}

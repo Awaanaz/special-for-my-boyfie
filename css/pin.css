@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace;
+}
+
+.pin-container {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("../images/background/background-pin.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.pin-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    text-align: center;
+}
+
+.pin-content h2 {
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+.pin-content p {
+    font-size: 14px;
+}
+
+
+.pin-display {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.pin-box {
+    width: 60px;
+    height: 60px;
+    border: 2px solid white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pin-box img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 65px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.keypad button {
+    width: 65px;
+    height: 65px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: rgba(10, 30, 90, 0.3);
+    color: white;
+    font-family: monospace;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.keypad button:hover {
+    background: #3158e8;
+    color: #ffffff;
+    transform: scale(1.08);
+}
+
+.keypad button:active {
+    transform: scale(0.95);
+}
+
+.popup {
+    display: none;
+    position: absolute;
+    width: 90%;
+    max-width: 480px;
+    background: #D5D5D0;
+    color: black;
+    border: 3px solid white;
+    box-shadow: 5px 5px 0 #111;
+    padding-bottom: 20px;
+    z-index: 10;
+}
+
+.popup-header {
+    height: 32px;
+    padding: 5px 10px;
+    background: #1910B9;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popup-header button {
+    cursor: pointer;
+}
+
+.popup-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    padding: 30px 15px;
+}
+
+.error-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #E53935;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.popup-content p {
+    font-size: 18px;
+}
+
+.popup-ok {
+    display: block;
+    margin: auto;
+    padding: 7px 35px;
+    font-family: monospace;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .pin-content h2 {
+        font-size: 18px;
+    }
+
+    .keypad {
+        grid-template-columns: repeat(3, 58px);
+    }
+
+    .keypad button {
+        width: 58px;
+        height: 65px;
+    }
+}

@@ -1,0 +1,161 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.letter-container {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 25px 40px;
+}
+
+/* HEADER HOME */
+.letter-header {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 10;
+}
+
+/* HOME BUTTON */
+.btn-home {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* ALL BUTTON STYLE */
+.btn-home,
+.book-navigation button {
+    background: rgba(23, 37, 84, 0.7);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 4px 4px 0 #000000;
+
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* HOVER EFFECT */
+.btn-home:hover,
+.book-navigation button:hover:not(:disabled) {
+    background: rgba(53, 86, 194, 0.7);
+    transform: translateY(-3px);
+}
+
+/* CLICK EFFECT */
+.btn-home:active,
+.book-navigation button:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 2px 2px 0 #000000;
+}
+
+/* MAIN CONTENT */
+.letter-content {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 90px 20px;
+    position: relative;
+}
+
+/* PAPER */
+.letter-paper {
+    position: relative;
+    width: min(750px, 85vw);
+    aspect-ratio: 1 / 0.82;
+}
+
+/* PAPER IMAGE */
+.paper-image {
+    position: absolute;
+    width: 125%;
+    height: 100%;
+    object-fit: contain;
+    inset: 0;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* AREA FOTO DAN TULISAN */
+.paper-inner {
+    position: absolute;
+    top: 13%;
+    left: 8%;
+    width: 76%;
+    height: 72%;
+    z-index: 2;
+}
+
+/* NAVIGATION BAWAH */
+.book-navigation {
+    position: absolute;
+    bottom: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* DISABLED BUTTON */
+.book-navigation button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    .letter-container {
+        padding: 18px;
+    }
+
+    .btn-home,
+    .book-navigation button {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .letter-content {
+        min-height: 100vh;
+        padding: 90px 10px;
+    }
+
+    .letter-paper {
+        width: 100%;
+    }
+
+    .book-navigation {
+        bottom: 40px;
+        gap: 12px;
+    }
+}

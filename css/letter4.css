@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: monospace;
+}
+
+/* MAIN */
+
+.letter-container {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 25px 40px;
+}
+
+/* BUTTON */
+.btn-home,
+.book-navigation button {
+    background: rgba(23, 37, 84, 0.7);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 4px 4px 0 #000000;
+
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-home {
+    text-decoration: none;
+}
+
+/* HOVER EFFECT */
+.btn-home:hover,
+.book-navigation button:hover:not(:disabled) {
+    background: rgba(53, 86, 194, 0.7);
+    transform: translateY(-3px);
+}
+
+/* CLICK EFFECT */
+.btn-home:active,
+.book-navigation button:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 2px 2px 0 #000000;
+}
+
+.letter-content {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 90px 20px;
+    position: relative;
+}
+
+/* LETTER */
+
+.letter-paper {
+    position: relative;
+    width: min(750px, 85vw);
+    aspect-ratio: 1 / 0.82;
+    flex-shrink: 0;
+}
+
+.paper-image {
+    position: absolute;
+    width: 130%;
+    height: 100%;
+    object-fit: contain;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.paper-inner {
+    position: absolute;
+    top: 13%;
+    left: 8%;
+    width: 76%;
+    height: 72%;
+    z-index: 2;
+}
+
+
+/* NAVIGATION */
+
+.book-navigation {
+    position: absolute;
+    bottom: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .letter-container {
+        padding: 18px;
+    }
+
+    .letter-content {
+        min-height: 100vh;
+        padding: 90px 10px;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .letter-paper {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .letter4-zay,
+    .letter4-me {
+        width: 27%;
+        max-width: 150px;
+    }
+
+    .book-navigation {
+        bottom: 40px;
+        gap: 12px;
+    }
+}

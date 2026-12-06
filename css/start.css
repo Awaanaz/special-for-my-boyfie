@@ -1,0 +1,53 @@
+
+/* Mengatur seluruh elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tampilan halaman */
+body {
+    font-family: monospace;
+    min-height: 100vh;
+}
+
+/* Background halaman START */
+.start-container {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("../images/background/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tombol START */
+.start-image {
+    width: 350px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.start-image:hover {
+    transform: scale(1.05);
+}
+
+/* Efek saat tombol ditekan */
+.start-button:active {
+    transform: scale(0.97);
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+    .start-button {
+        width: 260px;
+        height: 100px;
+        font-size: 32px;
+    }
+}
