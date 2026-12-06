@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret PIN</title>
+
+    <link rel="stylesheet" href="css/pin.css">
+    <script src="js/pin.js" defer></script>
+    <script src="js/music-global.js" defer></script>
+    <script src="js/falling.js" defer></script>
+</head>
+<body>
+
+    <main class="pin-container">
+        <section class="pin-content">
+            <p>Masukin Passwordnya cintaku</p>
+                <div class="pin-display">
+                    <div class="pin-box"></div>
+                    <div class="pin-box"></div>
+                    <div class="pin-box"></div>
+                    <div class="pin-box"></div>
+                </div>
+
+            <div class="keypad">
+                <button data-number="1">1</button>
+                <button data-number="2">2</button>
+                <button data-number="3">3</button>
+
+                <button data-number="4">4</button>
+                <button data-number="5">5</button>
+                <button data-number="6">6</button>
+
+                <button data-number="7">7</button>
+                <button data-number="8">8</button>
+                <button data-number="9">9</button>
+
+                <span></span>
+                <button data-number="0">0</button>
+                <button id="hapus">⌫</button>
+            </div>
+        </section>
+
+        <div class="popup" id="popup">
+            <div class="popup-header">
+                <span>No no sayangg</span>
+                <button id="tutup">×</button>
+            </div>
+
+            <div class="popup-content">
+                <span class="error-icon">!</span>
+                <p>Coba Lagi ya Sayangkuu</p>
+            </div>
+
+            <button class="popup-ok" id="ok">OK</button>
+        </div>
+    </main>
+
+</body>
+</html>

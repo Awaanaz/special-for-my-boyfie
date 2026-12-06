@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polaroid</title>
+
+    <link rel="stylesheet" href="css/polaroid.css">
+    <script src="js/polaroid.js" defer></script>
+    <script src="js/music-global.js" defer></script>
+    <script src="js/falling.js" defer></script>
+</head>
+<body>
+
+    <main class="polaroid-page">
+        <header class="page-header">
+            <a href="home.html" class="home-button">HOME</a>
+            <h1>SELAMAT DATANG SAYANG</h1>
+            <a href="moment.html" class="back-button">FLIPBOOK</a>
+        </header>
+
+        <p class="subtitle">Aku punya beberapa foto kita</p>
+
+        <section class="memory-layout">
+
+            <span class="deco star star-one">✦</span>
+            <span class="deco star star-two">✧</span>
+            <span class="deco star star-three">✦</span>
+            <span class="deco planet">🪐</span>
+            <span class="deco moon">☾</span>
+            <span class="deco sparkle">✧</span>
+            <span class="deco shooting-star">☄</span>
+            <span class="deco heart">♡</span>
+
+            <div class="left-photos">
+                <div class="polaroid photo-one">
+                    <img src="images/polaroid/1.jpg" alt="Our memory 1">
+                    <p>Akhirnya pertamina date :D</p>
+                </div>
+
+                <div class="polaroid photo-two">
+                    <img src="images/polaroid/5.jpg" alt="Our memory 2">
+                    <p>Hihi kita pelukan :3 </p>
+                </div>
+
+                <div class="polaroid photo-three">
+                    <img src="images/polaroid/3.jpg" alt="Our memory 3">
+                    <p>Kece ga sie kosepnya 😋</p>
+                </div>
+
+            </div>
+
+            <div class="printer-area">
+                <h2>MEMORY PRINTER</h2>
+                <p class="printer-caption"> </p>
+
+                <div class="printer">
+                    <div class="printer-top">
+                        <span class="printer-light"></span>
+                        <span class="printer-name"></span>
+                        <span class="printer-star">✦</span>
+                    </div>
+
+                    <div class="printer-screen">
+                        <span>✦</span>
+
+                    </div>
+
+                    <div class="printer-slot">
+                        <div class="slot-line"></div>
+                    </div>
+
+                    <div class="printer-bottom">
+                        <span>♡</span>
+                        <span>INSTANT PHOTO</span>
+                        <span>♡</span>
+                    </div>
+
+                    <div class="printed-photo" id="printedPhoto">
+                        <img id="printedImage" src="" alt="Printed memory">
+                        <p id="printedCaption"></p>
+                    </div>
+                </div>
+
+                <button class="print-button" id="printButton">
+                    ✦ PRINT A MEMORY ✦
+                </button>
+
+                <p class="print-status" id="printStatus">
+                
+                </p>
+            </div>
+
+            <div class="right-photos">
+                <div class="polaroid photo-four">
+                    <img src="images/polaroid/7.jpg" alt="Our memory 4">
+                    <p>One day ♡</p>
+                </div>
+
+                <div class="polaroid photo-five">
+                    <img src="images/polaroid/4.jpg" alt="Our memory 5">
+                    <p>Day one ♡</p>
+                </div>
+            </div>
+        </section>
+
+    <footer>
+        ♡ Made with Love -Naz ♡
+    </footer>
+    </main>
+
+
+    <div class="memory-popup" id="memoryPopup">
+        <div class="popup-content">
+            <button class="popup-close" id="popupClose">×</button>
+            <div class="popup-polaroid">
+                <img id="popupImage" src="" alt="Our memory">
+                <p id="popupCaption"></p>
+            </div>
+            <p class="popup-message">Semoga kita selalu bersama ya sayangg ♡</p>
+        </div>
+    </div>
+
+</body>
+</html>
